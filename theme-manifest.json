@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "name": "RESCENE WONI - 거제굴톤",
+  "summary": "거제 굴 껍데기의 자개 결을 담은 리센느 원이 테마입니다. 대화방에는 쇼! 음악중심 ‘Pretty Girl’ 무대의 원이가, 잠금 화면에는 노란 벽 앞 라이브 장면이 나옵니다.",
+  "tags": ["RESCENE", "리센느", "원이", "WONI", "거제굴톤", "자개", "MAMA", "Pretty Girl", "라이트"],
+  "kthemePath": "ios/rescene-woni.ktheme",
+  "androidDir": "android",
+  "androidSplashPath": "android/app/src/main/theme/drawable-xxhdpi/theme_splash_image.png",
+  "previews": {
+    "icon": "previews/theme-icon.png",
+    "chat": "previews/chat-bg.jpg",
+    "passcode": "previews/passcode-bg.jpg",
+    "splash": "previews/splash-android.jpg"
+  },
+  "creditsPath": "CREDITS.md",
+  "visibility": "public"
+}
