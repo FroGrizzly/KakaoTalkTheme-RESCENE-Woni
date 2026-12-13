@@ -7,7 +7,7 @@
 ## 설치
 
 - iOS에서는 [테마 파일](ios/rescene-woni.ktheme)을 내려받아 카카오톡에 공유하고 테마를 적용하세요.
-- Android에서는 Android Studio에서 [android](android) 폴더를 열어 APK를 빌드해 설치하세요.
+- Android에서는 [APK 빌드](../../actions/workflows/build-apk.yml)의 성공한 실행에서 아티팩트를 내려받아 압축을 풀거나, Android Studio에서 android 폴더를 열어 빌드하세요.
 
 ## 안내
 
